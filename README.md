@@ -7,12 +7,5 @@
 </p>
 
 ## GitHub Stats
-
-<p align="center">
-  <img src="./cards/stats.svg" height="180" alt="GitHub stats for 0x0d3ad" />
-  <img src="./cards/top-langs.svg" height="180" alt="Most used languages for 0x0d3ad" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=0x0d3ad&label=Profile%20views&color=B9571B&style=flat-square" alt="Profile views" />
-</p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x0d3ad&layout=compact&theme=vision-friendly-dark" alt="0x0d3ad" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=0x0d3ad&=anuraghazra&theme=vision-friendly-dark" alt="0x0d3ad" /></p>
