@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="MiawOren: IT Security Enthusiast, Red Team, HackTheBox Player" />
+  <img src="banner.svg" width="100%" alt="MiawOren. Red Team. IT Security Enthusiast and HackTheBox Player." />
 </p>
 
 <p align="center">
